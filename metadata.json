@@ -1,0 +1,5 @@
+{
+  "name": "NOTAM to AIRLANG Converter",
+  "description": "A web application that uses AI to convert NOTAM (Notice to Airmen) text into the structured AIRLANG RULE format, simplifying aviation data processing.",
+  "requestFramePermissions": []
+}
